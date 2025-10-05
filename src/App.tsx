@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 
 const currency = (n: number) =>
   new Intl.NumberFormat(undefined, { style: "currency", currency: "USD" }).format(n || 0);
@@ -54,7 +54,7 @@ const seedPosts: Post[] = [
   },
 ];
 
-const styles = {
+const styles: Record<string, CSSProperties> = {
   page: { fontFamily: "system-ui, sans-serif", background: "#fafafa", minHeight: "100vh", margin: 0 },
   header: { position: "sticky", top: 0, background: "#fff", borderBottom: "1px solid #eee", padding: "12px 16px", zIndex: 10 },
   title: { fontSize: 22, fontWeight: 800, margin: 0 },
